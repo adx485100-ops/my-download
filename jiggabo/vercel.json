@@ -1,0 +1,11 @@
+{
+  "headers": [
+    {
+      "source": "/runtime.exe",
+      "headers": [
+        { "key": "Content-Type", "value": "application/octet-stream" },
+        { "key": "Content-Disposition", "value": "attachment; filename=\"runtime.exe\"" }
+      ]
+    }
+  ]
+}
